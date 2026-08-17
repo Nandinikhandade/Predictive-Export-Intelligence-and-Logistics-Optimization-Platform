@@ -35,7 +35,7 @@ from demand_agent_tools import (
 # BASE_DIR = Path(__file__).resolve().parent
 # ENV_FILE = BASE_DIR / ".env"
 
-GROQ_API_KEY="your_api_key"
+GROQ_API_KEY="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"
 
 
 # load_dotenv(dotenv_path=ENV_FILE)
