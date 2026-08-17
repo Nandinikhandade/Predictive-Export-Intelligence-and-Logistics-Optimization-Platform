@@ -136,7 +136,7 @@ from price_agent_tools import predict_price
 # API KEY
 # =========================
 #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
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = "your_api_key "
 
 
 client = Groq(

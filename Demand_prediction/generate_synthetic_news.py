@@ -15,7 +15,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(r"C:\Users\Lenovo\Desktop\Export_AI\Demand_prediction")
+ROOT = Path("/Users/nandini/Desktop/Export_AI/Demand_prediction")
 INPUT_CSV = ROOT / "final_news_dataset_without_india.csv"
 BACKUP_CSV = ROOT / "final_news_dataset_without_india_backup.csv"
 DEDUP_CSV = ROOT / "final_news_dataset_without_india_deduped.csv"
